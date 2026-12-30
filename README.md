@@ -131,7 +131,7 @@
 </div>
 
 <div align="center">
-  <img src="https://herokuapp.com" alt="GitHub Streak"/>
+  <img src="https://demolab.com" alt="GitHub Streak"/>
 </div>
 
 <div align="center">
